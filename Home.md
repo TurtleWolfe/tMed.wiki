@@ -1,5 +1,3 @@
-Welcome to the tMed wiki!
-
 <div id="top"></div>
 <!--
 *** Thanks for checking out the Best-README-Template. If you have a suggestion
@@ -28,7 +26,8 @@ Welcome to the tMed wiki!
 <br />
 <div align="center">
   <a href="https://github.com/TurtleWolfe/tMed">
-    <img src="https://github.com/TurtleWolfe/tMed/blob/main/Best-README-Template-master/images/logo.png?raw=true" alt="Logo" width="80" height="80">
+    <!-- <img src="./Best-README-Template-master/images/logo.png" alt="Logo" width="80" height="80"> -->
+        <img src="https://github.com/TurtleWolfe/tMed/blob/main/Best-README-Template-master/images/logo.png?raw=true" alt="Logo" width="80" height="80">
   </a>
 
 <h3 align="center">project_title</h3>
@@ -190,11 +189,11 @@ Project Link: [https://github.com/TurtleWolfe/tMed](https://github.com/TurtleWol
 <!-- ACKNOWLEDGMENTS -->
 ## Acknowledgments
 
-* [Prof. E Hill]()
-* [Yong]()
-* [Sanay]()
-* [Francy]()
-* [TurtleWolfe]()
+* [Prof. E Hill](https://github.com/emhill "notes")
+* [Yong](https://github.com/ponpenw "notes")
+* [FrannyCam](https://github.com/frannycam "notes")
+* [SNaveed786](https://github.com/SNaveed786 "notes")
+* [TurtleWolfe](https://github.com/TurtleWolfe "notes")
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
