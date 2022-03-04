@@ -30,6 +30,7 @@ Welcome to the tMed wiki!
   <a href="https://github.com/TurtleWolfe/tMed">
     <img src="./Best-README-Template-master/images/logo.png" alt="Logo" width="80" height="80">
   </a>
+![android-chrome-192x192](https://user-images.githubusercontent.com/7327259/156680567-ff02ac0e-04bb-4e27-a291-57f4b1d2c212.png)
 
 <h3 align="center">project_title</h3>
 
